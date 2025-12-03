@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>heywhybamgallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="greet(); mytimer();">
+  
+    <script type="text/javascript">
+
+          function greet() {
+    const greetingElement = document.getElementById('greeting');
+    const date = new Date();
+    const hours = date.getHours();
+    // let name = prompt("enter your name")
+
+    if (hours < 12) {
+    //   document.getElementById("greeting").innerHTML= `Good morning ${name}.`
+        greetingElement.innerText = 'Good Morning Vista25!';
+    } else if (hours < 16) {
+    //   document.getElementById("greeting").innerHTML= `Good Afternoon ${name}.`
+        greetingElement.innerText = 'Good Afternoon Vista25!';
+    } else {
+    //   document.getElementById("greeting").innerHTML= `Good Evening ${name}.`
+        greetingElement.innerText = 'Good Evening Vista25!';
+    }
+}
+
+// document.getElementById("demo2").innerHTML="";
+//      setInterval(mytimer, 1000); 
+
+ function mytimer(){
+            let today=new Date();
+            document.getElementById("demo").innerHTML=today.toLocaleTimeString();
+            document.getElementById("demo2").innerHTML="";
+     setInterval(mytimer, 1000); 
+
+       
+        let year=today.getFullYear();
+        let month=today.getMonth() +1;
+        let day=today.getDate();
+        let weekday=today.getDay();
+        let date=today.toLocaleDateString();
+        let date2=today.toDateString();
+        let time=today.toTimeString();
+        let time2=today.toLocaleTimeString();   
+         }  
+
+
+       
+
+
+    </script>
+    <div id="parent">
+        <div id="top">
+        <h3 id="greeting"></h3>
+
+           <h4 id="demo"></h1> 
+             <h4 id="demo2"></h1>
+
+        </div>
+        <div id="overlay">
+
+            <img src="image/unnamed copy.jpg" id="image" alt="">
+            <p id="name"> Vista'25 <br>
+                <!-- <span id="state">Ondo State, Nigeria</span> <br> <br>
+                <span id="front">"Front-end developer, An Architect and a Pro.Photographer."</span> -->
+
+            </p>
+
+     
+                <a href="https://drive.google.com/drive/folders/1niSvBN-ZrmUWRR7tzkNp8jAFKfD8tkoE?usp=sharing" id="git"> Pictures</a> <br> <br>
+                <!-- <a href="https://www.tiktok.com/@heywhybamgallery?_r=1&_t=ZS-91UDyEDDqKu" id="front1">Tiktok </a> <br> <br>
+                <a href="https://www.linkedin.com/in/ayobami-oyebade-01a387218/" id="linkd">Linkedin</a> <br> <br> -->
+                <a href="http://wa.me/message/PXEFM2MPCWJOH1" id="twitter">Whatsapp Contact</a> <br> <br>
+                <!-- <a href="https://www.instagram.com/heywhybamgallery/" id="instagram">Instagram</a> <br> -->
+    
+
+
+        </div>
+
+
+
+
+    </div>
+    
+</body>
+</html>
